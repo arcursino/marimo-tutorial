@@ -1,5 +1,6 @@
 import marimo
 
+__generated_with = "0.26.1"
 app = marimo.App(width="medium")
 
 
@@ -7,6 +8,7 @@ app = marimo.App(width="medium")
 def _():
     import marimo as mo
     import pandas as pd
+
     return mo, pd
 
 
@@ -17,7 +19,6 @@ def _(mo):
     If you can see this page, your setup works.
     **Move the controls below** and watch everything update by itself.
     """)
-    return
 
 
 @app.cell
@@ -59,12 +60,15 @@ def _(daily, days, filtered, mo, package):
     - **Daily average:** {daily["downloads"].mean():,.0f}
     - **Top country:** {_top_country}
     """)
-    return
 
 
 @app.cell
 def _(daily, mo):
     mo.ui.table(daily.sort_values("date", ascending=False))
+
+
+@app.cell
+def _():
     return
 
 
