@@ -9,7 +9,7 @@ Materials for the PyCon US 2027 tutorial.
 3. **Clone this repo and install dependencies**:
 
    ```bash
-   git clone <REPO_URL>
+   git clone [<REPO_URL>](https://github.com/arcursino/marimo-tutorial.git)
    cd marimo-tutorial
    uv sync
    ```
