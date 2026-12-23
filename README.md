@@ -23,11 +23,15 @@ Materials for the PyCon US 2027 tutorial.
    A browser tab opens with the welcome notebook. Move the slider.
    If the numbers update, you are ready.
 
-## No-install option
+## No-install options
 
-Run the notebooks directly in your browser using **molab**: [Open in molab](molab.marimo.io/github/arcursino/marimo-tutorial/blob/main/00_welcome.py).
-*(Note: Module 1 terminal and git steps require a local setup).*
-molab users can follow along on the instructor's screen for those steps.
+If you cannot install anything locally, you have three ways to run the notebooks in your browser:
+
+1. **molab (requires a molab account):** [Open in molab](https://molab.marimo.io/github/arcursino/marimo-tutorial/blob/main/00_welcome.py) to run the notebook on marimo's cloud servers.
+2. **WebAssembly playground (no account needed):** [Open in marimo.app](https://marimo.app) to run Python directly in your browser via WebAssembly.
+3. **GitHub Codespaces (free GitHub account):** Click **Code -> Codespaces -> Create codespace on main** at the top of this repository, then run `uv run marimo edit 00_welcome.py` in the terminal.
+
+*(Note: The `git` and terminal steps in Module 1 require a terminal. **GitHub Codespaces** provides the closest experience to a local setup, while molab and WebAssembly users can follow those steps on the instructor's screen.)*
 
 ## Repository layout
 
