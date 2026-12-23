@@ -9,7 +9,7 @@ Materials for the PyCon US 2027 tutorial.
 3. **Clone this repo and install dependencies**:
 
    ```bash
-   git clone [<REPO_URL>](https://github.com/arcursino/marimo-tutorial.git)
+   git clone https://github.com/arcursino/marimo-tutorial.git
    cd marimo-tutorial
    uv sync
    ```
@@ -25,9 +25,8 @@ Materials for the PyCon US 2027 tutorial.
 
 ## No-install option
 
-If you could not install anything, open the notebooks in **molab**
-(marimo's free cloud notebooks) from your browser: <MOLAB_LINK>.
-Note: the git and terminal steps in Module 1 need a local setup.
+Run the notebooks directly in your browser using **molab**: [Open in molab](molab.marimo.io/github/arcursino/marimo-tutorial/blob/main/00_welcome.py).
+*(Note: Module 1 terminal and git steps require a local setup).*
 molab users can follow along on the instructor's screen for those steps.
 
 ## Repository layout
@@ -52,7 +51,6 @@ uv run python converted_notebook.py
 
 ## Data
 
-- **PyPI downloads**: aggregated from the public BigQuery dataset
-  `bigquery-public-data.pypi.file_downloads`. Snapshots are saved in `data/`,
-  so you do **not** need a Google account. Snapshot date: <DATE>.
-- **Ames Housing**: <SOURCE_AND_LICENSE>.
+* **PyPI downloads**: Aggregated from `bigquery-public-data.pypi.file_downloads` (local files in `data/`). Snapshot date: `2026-12-15`.
+* **Ames Housing**: Dean De Cock's Ames, Iowa dataset (OpenML / Kaggle, CC0 / Public Domain).
+
